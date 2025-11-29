@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <div class="con">
+          <h1 style="font-family:sans-serif;">CALCULATOR</h1>
+         <div class="display"><input type="text" id="inp" disabled></div>
+         <div class="bx">
+            <button class="btn" onclick="clickno('(')">(</button>
+            <input type="button" value=")" onclick="clickno(')')" class="btn">
+            <button class="btn"onclick="clicknno('%')">%</button>
+            <button class="btn" onclick="clickno('/')">/</button>
+            <button class="btn"onclick="clickno('7')">7</button>
+            <button class="btn" onclick="clickno('8')">8</button>
+            <button class="btn"onclick="clickno('9')">9</button>
+            <button class="btn"onclick="clickno('*')">*</button>
+            <button class="btn"onclick="clickno('4')">4</button>
+            <button class="btn"onclick="clickno('5')">5</button>
+            <button class="btn"onclick="clickno('6')">6</button>
+            <button class="btn"onclick="clickno('-')">-</button>
+            <button class="btn"onclick="clickno('1')">1</button>
+            <button class="btn"onclick="clickno('2')">2</button>
+            <button class="btn"onclick="clickno('3')">3</button>
+            <button class="btn"onclick="clickno('+')">+</button>
+            <button class="btn"onclick="AllClear()">AC</button>
+            <button class="btn"onclick="clickno('0')">0</button>
+            <button class="btn"onclick="clickno('.')">.</button>
+            <button class="btn" onclick="equal()" id="equal">=</button>
+            <!-- <button onclick="deletee()">  del</button> -->
+         </div>
+    </div>
+    <script src="calculator.js"></script>
+</body>
+</html>
